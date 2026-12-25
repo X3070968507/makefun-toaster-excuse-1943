@@ -2,8 +2,8 @@
 """Print the toaster's one-line excuse."""
 
 LINE = (
-    "You keep cranking my dial to 7 and ignoring my crumb tray for a month, "
-    "so I finally gave your toast the cremation my old crumbs deserved."
+    "You crank me to 7, slam my lever, and haven't emptied my crumb tray "
+    "since November, so I cremated your toast to join the crumbs you abandoned."
 )
 
 
